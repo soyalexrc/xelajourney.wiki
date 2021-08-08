@@ -1,1 +1,2 @@
-Welcome to the xelajourney wiki!
+# this is an example of a wiki
+
